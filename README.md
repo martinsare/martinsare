@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/martinsare/martinsare/main/banner.png" />
+  <img src="https://raw.githubusercontent.com/martinsare/martinsare/main/martinsare-wordmark-dark.svg" />
 </p>
 
 <h1 align="center">Martins Are</h1>
