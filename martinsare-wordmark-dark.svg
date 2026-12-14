@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <rect width="1200" height="280" rx="24" fill="#090a0d"/>
+  <g transform="translate(28, 12) scale(0.256)" fill="#ffffff">
+    <polygon points="270,235 352,235 500,390 648,235 730,235 730,765 648,765 648,354 500,502 352,354 352,765 270,765"/>
+  <polygon points="500,502 648,765 562,765 500,652 438,765 352,765"/>
+  </g>
+  <text x="278" y="166" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="78" font-weight="800" letter-spacing="14">MARTINSARE</text>
+</svg>
